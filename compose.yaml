@@ -1,0 +1,7 @@
+﻿services:
+  gym.ai.api:
+    image: gym.ai.api
+    build:
+      context: .
+      dockerfile: Gym.Ai.Api/Dockerfile
+
